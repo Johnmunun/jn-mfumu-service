@@ -22,7 +22,7 @@ export default function Home() {
     <main>
       <HeroSection />
 
-      <section className="bg-white px-6 py-24 sm:px-10 lg:px-4">
+      <section className="bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-4 lg:py-24">
         <Reveal>
           <div className="mx-auto w-full max-w-6xl">
             <SectionHeading
@@ -31,7 +31,7 @@ export default function Home() {
               description="Une équipe structurée, des prestations fiables et une relation de confiance durable."
               align="center"
             />
-            <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-8 grid grid-cols-2 gap-5 sm:mt-12 sm:gap-8 lg:grid-cols-4">
               {stats.map((stat, index) => {
                 const Icon = statIcons[stat.label];
 
@@ -44,8 +44,8 @@ export default function Home() {
                           <Icon className="h-5 w-5" />
                         </div>
                       )}
-                      <p className="text-4xl font-extrabold text-brand-blue">{stat.value}</p>
-                      <p className="mt-2 text-sm text-brand-gray">{stat.label}</p>
+                      <p className="text-3xl font-extrabold text-brand-blue lg:text-4xl">{stat.value}</p>
+                      <p className="mt-1 text-xs text-brand-gray sm:mt-2 sm:text-sm">{stat.label}</p>
                     </article>
                   </Reveal>
                 );
@@ -55,7 +55,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="bg-brand-gray-light/50 px-6 py-16 sm:px-10 lg:px-4">
+      <section className="bg-brand-gray-light/50 px-4 py-12 sm:px-6 sm:py-16 lg:px-4">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal>
             <SectionHeading
@@ -65,25 +65,25 @@ export default function Home() {
               align="center"
             />
           </Reveal>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-5 sm:mt-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
             {services.slice(0, 6).map((service, index) => (
               <Reveal key={service.slug} delay={index * 80}>
                 <ServiceCard service={service} index={index} />
               </Reveal>
             ))}
           </div>
-          <Reveal className="mt-10 text-center" delay={200}>
-            <Link href="/services" className="btn-primary">
+          <Reveal className="mt-8 text-center sm:mt-10" delay={200}>
+            <Link href="/services" className="btn-primary w-full justify-center sm:w-auto">
               Voir tous les services
             </Link>
           </Reveal>
         </div>
       </section>
 
-      <section className="px-6 py-16 sm:px-10 lg:px-4">
+      <section className="px-4 py-12 sm:px-6 sm:py-16 lg:px-4">
         <Reveal>
-          <div className="mx-auto grid w-full max-w-6xl items-center gap-10 rounded-3xl bg-white p-8 shadow-sm lg:grid-cols-2 lg:p-12">
-            <Reveal direction="left" className="relative h-80 overflow-hidden rounded-2xl">
+          <div className="mx-auto grid w-full max-w-6xl items-center gap-8 rounded-2xl bg-white p-5 shadow-sm sm:rounded-3xl sm:p-8 lg:grid-cols-2 lg:gap-10 lg:p-12">
+            <Reveal direction="left" className="relative h-52 overflow-hidden rounded-2xl sm:h-80 lg:h-80">
               <Image
                 src={images.about}
                 alt="Équipe JN MFUMU SERVICE"
@@ -115,7 +115,7 @@ export default function Home() {
                   );
                 })}
               </ul>
-              <Link href="/a-propos" className="btn-primary mt-8">
+              <Link href="/a-propos" className="btn-primary mt-6 w-full justify-center sm:mt-8 sm:w-auto">
                 En savoir plus
               </Link>
             </Reveal>
@@ -123,14 +123,14 @@ export default function Home() {
         </Reveal>
 
         <Reveal className="mx-auto mt-6 w-full max-w-6xl">
-          <div className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-brand-blue px-8 py-6 text-white sm:flex-row sm:items-center">
+          <div className="flex flex-col items-center justify-between gap-4 rounded-2xl bg-brand-blue px-5 py-5 text-center text-white sm:flex-row sm:items-center sm:px-8 sm:py-6 sm:text-left">
             <p className="max-w-xl text-sm leading-7 text-slate-200">
               Rejoignez les entreprises et institutions qui nous font confiance
               pour leurs besoins multiservices.
             </p>
             <Link
               href="/contact"
-              className="rounded-full border border-brand-orange bg-brand-orange px-6 py-3 text-sm font-semibold text-white hover:bg-brand-orange-dark"
+              className="w-full rounded-full border border-brand-orange bg-brand-orange px-6 py-3 text-center text-sm font-semibold text-white hover:bg-brand-orange-dark sm:w-auto"
             >
               Contactez-nous
             </Link>
@@ -138,7 +138,7 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="bg-white px-6 py-16 sm:px-10 lg:px-4">
+      <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-4">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal>
             <SectionHeading
@@ -162,7 +162,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-brand-gray-light/50 px-6 py-16 sm:px-10 lg:px-4">
+      <section className="bg-brand-gray-light/50 px-4 py-12 sm:px-6 sm:py-16 lg:px-4">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal>
             <SectionHeading
@@ -172,10 +172,10 @@ export default function Home() {
               align="center"
             />
           </Reveal>
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+          <div className="mt-8 grid gap-5 sm:mt-10 sm:gap-6 lg:grid-cols-3">
             {testimonials.map((item, index) => (
               <Reveal key={item.name} delay={index * 100}>
-                <article className="card-animated rounded-2xl border border-brand-gray-light bg-white p-6 shadow-sm">
+                <article className="card-animated rounded-2xl border border-brand-gray-light bg-white p-5 shadow-sm sm:p-6">
                   <Quote className="mb-4 h-8 w-8 text-orange-200" />
                   <div className="mb-4 flex gap-1">
                     {Array.from({ length: item.rating }).map((_, starIndex) => (
@@ -199,17 +199,17 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="px-6 pb-20 sm:px-10 lg:px-4">
+      <section className="px-4 pb-16 sm:px-6 sm:pb-20 lg:px-4">
         <Reveal>
-          <div className="mx-auto w-full max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-r from-brand-blue via-[#0f2238] to-brand-blue-light p-8 text-center text-white sm:p-12">
-            <h2 className="text-2xl font-bold sm:text-3xl">
+          <div className="mx-auto w-full max-w-6xl overflow-hidden rounded-2xl bg-gradient-to-r from-brand-blue via-[#0f2238] to-brand-blue-light p-6 text-center text-white sm:rounded-3xl sm:p-12">
+            <h2 className="text-xl font-bold sm:text-2xl lg:text-3xl">
               Prêt à démarrer votre projet avec nous ?
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-slate-200">
               Demandez un devis personnalisé et recevez une proposition adaptée à
               votre besoin.
             </p>
-            <Link href="/devis" className="btn-primary mt-7">
+            <Link href="/devis" className="btn-primary mt-6 w-full justify-center sm:mt-7 sm:w-auto">
               Demander un devis
             </Link>
           </div>

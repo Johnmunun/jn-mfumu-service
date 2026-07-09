@@ -21,11 +21,11 @@ export function SectionHeading({
   return (
     <div className={`max-w-3xl ${alignment}`}>
       <p className="badge-pill">{eyebrow}</p>
-      <h2 className={`mt-4 text-2xl font-bold sm:text-4xl ${titleColor}`}>
+      <h2 className={`mt-3 text-xl font-bold sm:mt-4 sm:text-2xl lg:text-4xl ${titleColor}`}>
         {title}
       </h2>
       {description && (
-        <p className={`mt-3 text-base leading-8 ${descriptionColor}`}>
+        <p className={`mt-2 text-sm leading-7 sm:mt-3 sm:text-base sm:leading-8 ${descriptionColor}`}>
           {description}
         </p>
       )}

@@ -6,7 +6,7 @@ type LogoProps = {
 };
 
 const sizes = {
-  sm: { width: 160, height: 83, className: "h-10 w-auto sm:h-11" },
+  sm: { width: 160, height: 83, className: "h-9 w-auto max-w-[128px] sm:h-11 sm:max-w-none" },
   md: { width: 200, height: 104, className: "h-14 w-auto" },
   lg: { width: 280, height: 146, className: "h-20 w-auto" },
 };

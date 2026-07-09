@@ -16,7 +16,7 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
 
   return (
     <article className="card-animated group overflow-hidden rounded-2xl bg-white shadow-md">
-      <div className="relative h-48 overflow-hidden">
+      <div className="relative h-44 overflow-hidden lg:h-48">
         {image && (
           <Image
             src={image}
@@ -26,13 +26,13 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
             sizes="(max-width: 1024px) 100vw, 33vw"
           />
         )}
-        <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 bg-brand-blue/90 px-4 py-3 text-white">
-          {Icon && <Icon className="h-5 w-5 shrink-0 text-brand-orange" />}
-          <h3 className="text-sm font-semibold">{service.title}</h3>
-          <ArrowRight className="ml-auto h-4 w-4 opacity-70 transition group-hover:translate-x-1 group-hover:opacity-100" />
+        <div className="absolute inset-x-0 bottom-0 flex items-center gap-2 bg-brand-blue/90 px-3 py-2.5 text-white lg:gap-3 lg:px-4 lg:py-3">
+          {Icon && <Icon className="h-4 w-4 shrink-0 text-brand-orange lg:h-5 lg:w-5" />}
+          <h3 className="min-w-0 flex-1 text-xs font-semibold leading-tight line-clamp-2 lg:text-sm lg:line-clamp-none">{service.title}</h3>
+          <ArrowRight className="hidden h-4 w-4 shrink-0 opacity-70 transition group-hover:translate-x-1 group-hover:opacity-100 lg:block" />
         </div>
       </div>
-      <div className="p-5">
+      <div className="p-4 lg:p-5">
         <p className="text-xs font-semibold tracking-[0.18em] text-brand-gray uppercase">
           Service {String(index + 1).padStart(2, "0")}
         </p>

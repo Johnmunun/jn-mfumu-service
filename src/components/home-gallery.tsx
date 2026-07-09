@@ -87,7 +87,7 @@ export function HomeGallery({ items }: HomeGalleryProps) {
           {items.map((item) => (
             <article
               key={item.title}
-              className="relative h-72 w-[88vw] max-w-sm shrink-0 snap-center overflow-hidden rounded-2xl shadow-md"
+              className="relative h-64 w-[85vw] max-w-sm shrink-0 snap-center overflow-hidden rounded-2xl shadow-md"
             >
               <Image
                 src={item.image}

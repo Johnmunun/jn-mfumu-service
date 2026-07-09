@@ -7,13 +7,15 @@ import { company, footerLinks, valueItems } from "@/lib/site-data";
 export function SiteFooter() {
   return (
     <footer className="mt-0 border-t border-white/10 bg-brand-blue text-white">
-      <div className="mx-auto grid w-full max-w-6xl gap-8 px-6 py-12 lg:grid-cols-4 lg:px-4">
-        <div className="lg:col-span-2">
-          <Logo size="md" />
-          <p className="mt-4 max-w-md text-sm leading-7 text-slate-300">
+      <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 sm:py-12 lg:grid-cols-4 lg:px-4">
+        <div className="text-center lg:col-span-2 lg:text-left">
+          <div className="flex justify-center lg:justify-start">
+            <Logo size="md" />
+          </div>
+          <p className="mx-auto mt-4 max-w-md text-sm leading-7 text-slate-300 lg:mx-0">
             {company.slogan}
           </p>
-          <div className="mt-4 flex flex-wrap gap-2">
+          <div className="mt-4 grid grid-cols-2 gap-2 lg:flex lg:flex-wrap">
             {valueItems.map((value) => {
               const Icon = valueIcons[value.label];
 
@@ -30,7 +32,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div>
+        <div className="text-center lg:text-left">
           <p className="text-sm font-semibold text-white">Liens rapides</p>
           <div className="mt-3 flex flex-col gap-2 text-sm text-slate-300">
             {footerLinks.map((link) => (
@@ -45,13 +47,13 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div>
+        <div className="text-center lg:text-left">
           <p className="text-sm font-semibold text-white">Contact</p>
-          <p className="mt-3 flex items-center gap-2 text-sm text-slate-300">
+          <p className="mt-3 flex items-center justify-center gap-2 text-sm text-slate-300 lg:justify-start">
             <Mail className="h-4 w-4 text-brand-orange" />
             {company.email}
           </p>
-          <p className="mt-2 flex items-start gap-2 text-sm text-slate-300">
+          <p className="mt-2 flex items-start justify-center gap-2 text-sm text-slate-300 lg:justify-start">
             <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" />
             {company.address}
           </p>

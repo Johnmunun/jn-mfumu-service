@@ -36,7 +36,7 @@ export default function RootLayout({
       <body className="min-h-full bg-background font-sans text-slate-900">
         <div className="flex min-h-screen flex-col">
           <SiteHeader />
-          <div className="flex-1">{children}</div>
+          <div className="flex-1 pb-20 lg:pb-0">{children}</div>
           <SiteFooter />
           <WhatsAppButton />
         </div>

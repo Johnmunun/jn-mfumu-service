@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="px-6 py-12 sm:px-10 lg:px-4">
-      <section className="mx-auto w-full max-w-6xl rounded-3xl bg-gradient-to-r from-brand-blue to-brand-blue-light p-8 text-white sm:p-10">
+    <main className="px-4 py-10 sm:px-6 sm:py-12 lg:px-4">
+      <section className="mx-auto w-full max-w-6xl rounded-2xl bg-gradient-to-r from-brand-blue to-brand-blue-light p-6 text-white sm:rounded-3xl sm:p-10">
         <SectionHeading
           eyebrow="Contact"
           title="Restons en contact"
@@ -23,7 +23,7 @@ export default function ContactPage() {
       </section>
 
       <section className="mx-auto mt-8 grid w-full max-w-6xl gap-6 lg:grid-cols-2">
-        <article className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+        <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:rounded-3xl sm:p-8">
           <h2 className="text-xl font-bold text-slate-900">Informations</h2>
 
           <div className="mt-6 space-y-5">
@@ -109,7 +109,7 @@ export default function ContactPage() {
 
           <Link
             href="/devis"
-            className="btn-primary mt-8"
+            className="btn-primary mt-8 w-full justify-center sm:w-auto"
           >
             Demander un devis
           </Link>
@@ -119,7 +119,7 @@ export default function ContactPage() {
           <iframe
             title="Localisation JN MFUMU SERVICE"
             src={company.mapEmbed}
-            className="h-full min-h-[420px] w-full"
+            className="h-full min-h-[280px] w-full sm:min-h-[420px]"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />

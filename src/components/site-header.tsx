@@ -20,7 +20,7 @@ export function SiteHeader() {
           : "sticky top-0 z-50 border-b border-white/5 bg-brand-blue backdrop-blur"
       }
     >
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-4">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-3 py-3 sm:gap-4 sm:px-6 sm:py-4 lg:px-4">
         <Logo size="sm" />
 
         <nav className="hidden items-center gap-2 lg:flex">
