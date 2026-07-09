@@ -2,10 +2,10 @@ export const company = {
   name: "JN MFUMU SERVICE",
   slogan: "Votre partenaire de confiance pour les services professionnels.",
   email: "contact@jnmfumuservice.cd",
-  address: "Kinshasa, République Démocratique du Congo",
+  address: "Kolwezi, République Démocratique du Congo",
   whatsapp: "243810081245",
   mapEmbed:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255168.097589845!2d15.266293!3d-4.321705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a33f7d0f0e6f7%3A0x8f4c8e8e8e8e8e8e!2sKinshasa!5e0!3m2!1sfr!2scd!4v1700000000000!5m2!1sfr!2scd",
+    "https://maps.google.com/maps?q=Kolwezi,+R%C3%A9publique+D%C3%A9mocratique+du+Congo&t=&z=13&ie=UTF8&iwloc=&output=embed",
   socials: [
     { label: "Facebook", href: "https://facebook.com" },
     { label: "Instagram", href: "https://instagram.com" },
