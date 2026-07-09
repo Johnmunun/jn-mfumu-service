@@ -1,7 +1,7 @@
 export const company = {
   name: "JN MFUMU SERVICE",
   slogan: "Votre partenaire de confiance pour les services professionnels.",
-  email: "contact@jnmfumuservice.cd",
+  email: "jnmfumuservice@gmail.com",
   address: "Kolwezi, République Démocratique du Congo",
   whatsapp: "243810081245",
   mapEmbed:
