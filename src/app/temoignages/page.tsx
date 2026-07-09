@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Quote, Star } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
-import { testimonials } from "@/lib/site-data";
+import { testimonialNameColors, testimonials } from "@/lib/site-data";
 
 export const metadata: Metadata = {
   title: "Témoignages | JN MFUMU SERVICE",
@@ -34,7 +34,11 @@ export default function TestimonialsPage() {
                 ))}
               </div>
               <p className="text-sm leading-7 text-slate-600">"{item.text}"</p>
-              <p className="mt-4 text-sm font-semibold text-slate-900">{item.name}</p>
+              <p
+                className={`mt-4 text-sm font-semibold ${testimonialNameColors[item.nameColor]}`}
+              >
+                {item.name}
+              </p>
               <p className="text-xs text-slate-500">{item.role}</p>
             </article>
           ))}

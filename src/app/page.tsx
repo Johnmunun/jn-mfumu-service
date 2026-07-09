@@ -13,6 +13,7 @@ import {
   images,
   services,
   stats,
+  testimonialNameColors,
   testimonials,
   valueItems,
 } from "@/lib/site-data";
@@ -188,7 +189,9 @@ export default function Home() {
                   <p className="text-sm leading-7 text-slate-600">
                     &ldquo;{item.text}&rdquo;
                   </p>
-                  <p className="mt-4 text-sm font-semibold text-brand-blue">
+                  <p
+                    className={`mt-4 text-sm font-semibold ${testimonialNameColors[item.nameColor]}`}
+                  >
                     {item.name}
                   </p>
                   <p className="text-xs text-brand-gray">{item.role}</p>

@@ -194,24 +194,35 @@ export const gallery = [
   },
 ];
 
+export type TestimonialNameColor = "black" | "blue" | "red";
+
+export const testimonialNameColors: Record<TestimonialNameColor, string> = {
+  black: "text-slate-900",
+  blue: "text-brand-blue",
+  red: "text-brand-red",
+};
+
 export const testimonials = [
   {
-    name: "Marie K.",
-    role: "Directrice d'école",
+    name: "Monsieur Cyrille",
+    role: "Client satisfait",
     text: "Une équipe professionnelle et réactive. Le service de mise à disposition d'enseignants a parfaitement répondu à nos besoins.",
     rating: 5,
+    nameColor: "black" as const,
   },
   {
-    name: "Patrick M.",
-    role: "Entrepreneur",
+    name: "Ir Hiram KIBINDA",
+    role: "Client professionnel",
     text: "JN MFUMU SERVICE a assuré la sécurité de notre événement corporate avec sérieux et discipline. Nous recommandons vivement.",
     rating: 5,
+    nameColor: "blue" as const,
   },
   {
-    name: "Grace T.",
-    role: "Organisatrice d'événements",
+    name: "Gestionnaire Hulda KIBUTO",
+    role: "Cliente satisfaite",
     text: "Organisation impeccable, protocolat soigné et traiteur de qualité. Un partenaire de confiance pour nos cérémonies.",
     rating: 5,
+    nameColor: "red" as const,
   },
 ];
 
