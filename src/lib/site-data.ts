@@ -48,35 +48,28 @@ export const about = {
   ],
 };
 
+const unsplash = (id: string, width = 800) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${width}&q=80`;
+
 export const images = {
-  hero:
-    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80",
-  about:
-    "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
-  servicesHero:
-    "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
-  security:
-    "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
-  education:
-    "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
-  events:
-    "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
+  hero: unsplash("1739298061740-5ed03045b280", 1600),
+  about: unsplash("1573164574572-cb89e39749b4", 1200),
+  servicesHero: unsplash("1758519289200-384c7ef2d163", 1200),
+  security: unsplash("1712385224652-f881a9ba4067", 800),
+  education: unsplash("1665586510498-4d2e5d29e2f4", 800),
+  events: unsplash("1515657834497-26509e295154", 800),
 };
 
 export const serviceImages: Record<string, string> = {
   preceptorat: images.education,
-  "couverture-mediatique":
-    "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80",
+  "couverture-mediatique": unsplash("1754233597288-4fb399b854fb"),
   gardiennage: images.security,
-  "securite-evenementielle": images.security,
-  "organisation-evenements": images.events,
-  "disposition-enseignants": images.education,
-  "femmes-de-menage":
-    "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
-  protocolat:
-    "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
-  "service-traiteur":
-    "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=80",
+  "securite-evenementielle": unsplash("1632215863479-201029d93143"),
+  "organisation-evenements": unsplash("1661332306744-70f9ed1a7f40"),
+  "disposition-enseignants": unsplash("1573164574397-dd250bc8a598"),
+  "femmes-de-menage": unsplash("1758273238368-1e2ada245183"),
+  protocolat: unsplash("1649677874593-a04cb075c7a0"),
+  "service-traiteur": unsplash("1603496987674-79600a000f55"),
 };
 
 export const heroFeatures = [
@@ -164,33 +157,27 @@ export const services: ServiceItem[] = [
 export const gallery = [
   {
     title: "Événements",
-    image:
-      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
+    image: unsplash("1661332306744-70f9ed1a7f40"),
   },
   {
     title: "Sécurité",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    image: images.security,
   },
   {
     title: "Préceptorat",
-    image:
-      "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+    image: images.education,
   },
   {
     title: "Service traiteur",
-    image:
-      "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=80",
+    image: unsplash("1638436684761-7e59f8a9072f"),
   },
   {
     title: "Couverture médiatique",
-    image:
-      "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80",
+    image: unsplash("1622750657128-8d1db9f1ba06"),
   },
   {
     title: "Protocolat",
-    image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
+    image: unsplash("1649677874593-a04cb075c7a0"),
   },
 ];
 
